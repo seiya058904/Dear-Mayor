@@ -1,32 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
-  <title id="title">Dear Mayor — illustrated letter cover</title>
-  <desc id="desc">Illustrated cream letter paper, a wax seal and a pen for Dear Mayor, a quiet game about answering a small town.</desc>
-  <defs>
-    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffdf4"/><stop offset="1" stop-color="#f5ecd9"/></linearGradient>
-    <radialGradient id="light"><stop stop-color="#f8e8bd"/><stop offset="1" stop-color="#e7ddc6"/></radialGradient>
-  </defs>
-  <rect width="1200" height="400" rx="20" fill="url(#light)"/>
-  <rect x="18" y="18" width="1164" height="364" rx="12" fill="none" stroke="#ac9673"/>
-  <path d="M45 58h28M59 44v28M1127 342h28M1141 328v28" stroke="#ac9673" stroke-width="2"/>
-  <g font-family="Georgia, 'Times New Roman', serif" fill="#45392c">
-    <text x="66" y="110" font-size="21" letter-spacing="5">LETTERS FROM A SMALL TOWN</text>
-    <text x="61" y="190" font-size="73" letter-spacing="2">DEAR MAYOR</text>
-    <text x="66" y="244" font-size="28">Every answer leaves a trace.</text>
-  </g>
-  <path d="M66 278h520" stroke="#bfa67d"/>
-  <g font-family="Arial, sans-serif" fill="#6a5740" font-size="16" letter-spacing="3">
-    <text x="66" y="316">READ</text><text x="218" y="316">REPLY</text><text x="376" y="316">REMEMBER</text>
-  </g>
-  <g transform="translate(800 35) rotate(7 140 155)">
-    <rect x="11" y="15" width="263" height="309" rx="5" fill="#c9b99a" opacity=".42"/>
-    <rect width="263" height="309" rx="5" fill="url(#paper)" stroke="#b6a17b"/>
-    <path d="M32 40h199M32 49h199" stroke="#bcaa8a"/>
-    <path d="M38 86h163M38 105h184M38 124h172M38 143h151M38 172h178M38 191h128" stroke="#a19581" stroke-width="3" stroke-linecap="round"/>
-    <path d="M39 238c29-22 16 23 42 0s21 18 44 0" fill="none" stroke="#6b5c49" stroke-width="2.5"/>
-    <circle cx="199" cy="256" r="27" fill="#9a5149"/><circle cx="199" cy="256" r="20" fill="none" stroke="#c58670"/>
-    <path d="M189 264v-17l10-7 10 7v17h-20m5 0v-11h10v11" fill="none" stroke="#efd7b2" stroke-width="2"/>
-  </g>
-  <path d="M1107 80c21 74 8 143-11 219" fill="none" stroke="#776647" stroke-width="8" stroke-linecap="round"/>
-  <path d="m1096 299-6 26 12-22" fill="#45392c"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Dear Mayor</title>
+<desc id="desc">A little town and its clock tower inside a cream envelope sealed in red wax.</desc>
+<defs>
+<linearGradient id="letter" x2="0" y2="1">
+<stop offset="0" stop-color="#fff6dc"/>
+<stop offset="1" stop-color="#e3c18c"/>
+</linearGradient>
+<linearGradient id="sky" x2="0" y2="1">
+<stop offset="0" stop-color="#488080"/>
+<stop offset="1" stop-color="#cad4af"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="1200" height="520" rx="0" fill="#e9d5ac"/>
+<g transform="translate(888 232) rotate(-6) scale(1)" >
+<rect x="-296" y="-170" width="592" height="390" rx="0" fill="#ba9b70"/>
+</g>
+<g transform="translate(876 217) rotate(-6) scale(1)" >
+<rect x="-296" y="-170" width="592" height="310" rx="0" fill="url(#sky)"/>
+<circle cx="133" cy="-92" r="54" fill="#fff1c9"/>
+<path fill="#6b8c66" d="M-296-38Q-190-139-45-58T296-85V110H-296Z"/>
+<g transform="translate(-296 -27) rotate(0) scale(1)" >
+<rect x="0" y="0" width="75" height="160" rx="0" fill="#f0b876"/>
+<path fill="#273e3a" d="M-7 0L36-45L81 0Z"/>
+<rect x="9" y="-36" width="11" height="30" rx="0" fill="#ab3d2a"/>
+<rect x="10" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="10" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+</g>
+<g transform="translate(-222 -16) rotate(0) scale(1)" >
+<rect x="0" y="0" width="75" height="160" rx="0" fill="#fff1c9"/>
+<path fill="#cc6942" d="M-7 0L36-45L81 0Z"/>
+<rect x="9" y="-36" width="11" height="30" rx="0" fill="#ab3d2a"/>
+<rect x="10" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="10" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+</g>
+<g transform="translate(-148 -17) rotate(0) scale(1)" >
+<rect x="0" y="0" width="75" height="160" rx="0" fill="#f0b876"/>
+<path fill="#cc6942" d="M-7 0L36-45L81 0Z"/>
+<rect x="9" y="-36" width="11" height="30" rx="0" fill="#ab3d2a"/>
+<rect x="10" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="10" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+</g>
+<g transform="translate(-74 10) rotate(0) scale(1)" >
+<rect x="0" y="0" width="75" height="160" rx="0" fill="#fff1c9"/>
+<path fill="#273e3a" d="M-7 0L36-45L81 0Z"/>
+<rect x="9" y="-36" width="11" height="30" rx="0" fill="#ab3d2a"/>
+<rect x="10" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="10" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+</g>
+<g transform="translate(0 -24) rotate(0) scale(1)" >
+<rect x="0" y="0" width="75" height="160" rx="0" fill="#f0b876"/>
+<path fill="#cc6942" d="M-7 0L36-45L81 0Z"/>
+<rect x="9" y="-36" width="11" height="30" rx="0" fill="#ab3d2a"/>
+<rect x="10" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="10" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+</g>
+<g transform="translate(74 -27) rotate(0) scale(1)" >
+<rect x="0" y="0" width="75" height="160" rx="0" fill="#fff1c9"/>
+<path fill="#cc6942" d="M-7 0L36-45L81 0Z"/>
+<rect x="9" y="-36" width="11" height="30" rx="0" fill="#ab3d2a"/>
+<rect x="10" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="10" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+</g>
+<g transform="translate(148 0) rotate(0) scale(1)" >
+<rect x="0" y="0" width="75" height="160" rx="0" fill="#f0b876"/>
+<path fill="#273e3a" d="M-7 0L36-45L81 0Z"/>
+<rect x="9" y="-36" width="11" height="30" rx="0" fill="#ab3d2a"/>
+<rect x="10" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="10" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+</g>
+<g transform="translate(222 12) rotate(0) scale(1)" >
+<rect x="0" y="0" width="75" height="160" rx="0" fill="#fff1c9"/>
+<path fill="#cc6942" d="M-7 0L36-45L81 0Z"/>
+<rect x="9" y="-36" width="11" height="30" rx="0" fill="#ab3d2a"/>
+<rect x="10" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="14" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="10" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="31" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+<rect x="52" y="46" width="10" height="18" rx="0" fill="#273e3a"/>
+</g>
+<rect x="-69" y="-26" width="138" height="153" rx="0" fill="#fff1c9"/>
+<rect x="-26" y="-87" width="52" height="59" rx="0" fill="#fff1c9"/>
+<path fill="#273e3a" d="M-34-86L0-144L34-86ZM-85-21L0-66L85-21Z"/>
+<circle cx="0" cy="-83" r="15" fill="#fff1c9" stroke="#273e3a" stroke-width="3"/>
+<path fill="none" d="M0-94V-83L9-79" stroke="#273e3a" stroke-width="2"/>
+<rect x="-55" y="-10" width="9" height="68" rx="0" fill="#273e3a"/>
+<rect x="-30" y="-10" width="9" height="68" rx="0" fill="#273e3a"/>
+<rect x="-5" y="-10" width="9" height="68" rx="0" fill="#273e3a"/>
+<rect x="20" y="-10" width="9" height="68" rx="0" fill="#273e3a"/>
+<rect x="45" y="-10" width="9" height="68" rx="0" fill="#273e3a"/>
+<path fill="url(#letter)" d="M-296-35L0 98L296-35V220H-296Z"/>
+<path fill="none" d="M-296 213L0 46L296 213" stroke="#af8955" stroke-width="3"/>
+<circle cx="0" cy="78" r="49" fill="#ab3d2a"/>
+<circle cx="0" cy="78" r="39" fill="none" stroke="#ef9963" stroke-width="3"/>
+<path fill="none" d="M-24 84V69L0 53L24 69V95H-24ZM-9 95V76H8V95" stroke="#f9ba76" stroke-width="4"/>
+<g transform="translate(-65.9 -72) rotate(0) scale(1)" >
+<path fill="none" d="M-12-5Q-5-7 0 0Q5-10 14-9" stroke="#273e3a" stroke-width="3"/>
+</g>
+<g transform="translate(-163.1 -85) rotate(0) scale(1)" >
+<path fill="none" d="M-12-5Q-5-7 0 0Q5-10 14-9" stroke="#273e3a" stroke-width="3"/>
+</g>
+<g transform="translate(-96.5 -108.2) rotate(0) scale(1)" >
+<path fill="none" d="M-12-5Q-5-7 0 0Q5-10 14-9" stroke="#273e3a" stroke-width="3"/>
+</g>
+<g transform="translate(-71.4 -70.2) rotate(0) scale(1)" >
+<path fill="none" d="M-12-5Q-5-7 0 0Q5-10 14-9" stroke="#273e3a" stroke-width="3"/>
+</g>
+<g transform="translate(-120.4 -101.9) rotate(0) scale(1)" >
+<path fill="none" d="M-12-5Q-5-7 0 0Q5-10 14-9" stroke="#273e3a" stroke-width="3"/>
+</g>
+<path fill="none" d="M-295-32L-44 80M296-32L44 80" stroke="#c6a469" stroke-width="2"/>
+</g>
+<text x="58" y="165" fill="#273e3a" font-family="Georgia,serif" font-size="145" font-style="italic">Dear</text>
+<text x="53" y="307" fill="#273e3a" font-family="Georgia,serif" font-size="161" letter-spacing="-7">Mayor</text>
+<g transform="translate(493 57) rotate(-335) scale(1)" >
+<path fill="#273e3a" d="M-10 0H10L8 124L0 151L-8 124Z"/>
+<rect x="-10" y="-42" width="20" height="45" rx="8" fill="#ab3d2a"/>
+<rect x="-10" y="5" width="20" height="9" rx="0" fill="#b28948"/>
+</g>
+<path fill="none" d="M57 369Q111 346 178 362T312 365Q512 350 518 267Q519 240 478 226T430 193" stroke="#a78955" stroke-width="2"/>
 </svg>

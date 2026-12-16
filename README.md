@@ -1,10 +1,10 @@
-<h1 align="center">✉️ DEAR MAYOR</h1>
-
 <p align="center">
   <a href="https://seiya058904.github.io/Dear-Mayor/">
-    <img src="docs/media/readme-cover.svg" width="100%" alt="Illustrated cream letter paper, a wax seal and a pen for Dear Mayor, a quiet game about answering a small town." />
+    <img src="docs/media/readme-cover.svg" width="100%" alt="Dear Mayor — A little town and its clock tower inside a cream envelope sealed in red wax." />
   </a>
 </p>
+
+<h1 align="center">✉️ DEAR MAYOR</h1>
 
 <p align="center">
   <strong>Every letter asks for an answer. Every answer leaves a trace.</strong>
